@@ -161,7 +161,7 @@ safetensors==0.8.0
 scipy==1.18.1
 sentencepiece==0.2.1
 setproctitle==1.3.8
-setuptools==84.0.0
+setuptools==84.1.0
 sgl-deep-ep==0.1.2.post1
 sgl-deep-gemm==0.2.8
 sgl-fa3==0.1.0rc0
